@@ -4,6 +4,10 @@
 Có thể thêm, xem, sửa, xóa khoản chi, lọc theo mô tả và tính tổng số tiền
 của các khoản đang hiển thị.
 
+## Live Demo
+
+[Dùng thử Expense Tracker](https://expense-tracker-nmgx.onrender.com/)
+
 ## Yêu cầu
 
 - Node.js 24
